@@ -63,6 +63,7 @@ const main = async () => {
 		mintVerifier,
 		withdrawVerifier,
 		transferVerifier,
+		burnVerifier,
 		babyJubJub,
 		testERC20: erc20.target,
 	});
